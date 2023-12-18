@@ -11,8 +11,7 @@
 
 <p>所以此 V2Ray 教程的 V2Ray 服务器端配置将会使用我本人撰写的 <a href="https://github.com/233boy/v2ray/wiki/V2Ray一键安装脚本" target="_blank">V2Ray一键安装脚本</a></p>
 
-<p>这是一个对小白友好的 V2Ray 一键脚本，简化 V2Ray 安装和管理，你还可以快速打开 BBR 来优化 V2Ray<br />
-<!-- 此教程为 Windows 用户专属，如果你是 Mac 用户请查看：[V2Ray 一键搭建和优化详细图文教程 (Mac 用户专版)](/post/17/) --></p>
+<p>这是一个对小白友好的 V2Ray 一键脚本，简化 V2Ray 安装和管理，你还可以快速打开 BBR 来优化 V2Ray</p>
 
 <h2 id="v2ray">V2Ray</h2>
 
@@ -59,8 +58,6 @@ Just My Socks 详细图文购买教程
 </p>
 
 <h2 id="购买一个vps">购买一个VPS</h2>
-
-<!-- 如果你已经有VPS，请：[跳过这部分](#登录vps) -->
 
 <p>想要搭建 V2Ray， 拥有一个 VPS 是必需的。</p>
 
@@ -845,25 +842,59 @@ Just My Socks 购买及使用
 
 <p>Xshell 是一个易用的 SSH 客户端，要登录 VPS，当然需要 SSH 客户端</p>
 
-<p><a href="https://file.affpass.com/file/Xshell+Xftp.zip" target="_blank">Xshell 下载链接点我</a></p>
+<p><a href="https://cdn.netsarang.net/v7/Xshell-latest-p" target="_blank">Xshell 下载链接点我</a></p>
 
-<p>这是一个绿色版本的 Xshell ，打开链接后，就点击 <code>下载</code>，下载好了之后，就双击打开，然后点击 <code>浏览...</code> 可以选择解压的路径，比如说 D 盘，之后再选择 <code>解压</code> 即可。</p>
-
-
-
-<img src="https://i.loli.net/2018/12/27/5c24f0c995b84.jpg" alt="解压 Xshell"  loading="lazy" referrerPolicy="no-referrer">
+<p>下载好了就打开安装包来安装；<br />
 
 
-<p>然后在解压的目录找到 <code>Xshell+Xftp</code> 文件夹，打开它，之后找到 <code>!安装.bat</code> 并且右键选择 <code>以管理员身份运行</code>，安装完成后会有一个提示窗口，关闭即可。这样来就安装好了 Xshell</p>
+<img src="https://cdn.sa.net/2023/12/18/FtOXIWHSNG7lbao.png" alt="安装Xshell"  loading="lazy" referrerPolicy="no-referrer">
+</p>
+
+<p>接受协议<br />
 
 
+<img src="https://cdn.sa.net/2023/12/18/o1AX7b39s5tPvKf.png" alt="Xshell接受协议"  loading="lazy" referrerPolicy="no-referrer">
+</p>
 
-<img src="https://i.loli.net/2018/12/27/5c24f0c9994a4.jpg" alt="安装 Xshell"  loading="lazy" referrerPolicy="no-referrer">
+<p>选择安装文件夹<br />
 
+
+<img src="https://cdn.sa.net/2023/12/18/XLQUqfSFtCB7Dvw.png" alt="Xshell选择安装文件夹"  loading="lazy" referrerPolicy="no-referrer">
+</p>
+
+<p>选择程序文件夹<br />
+
+
+<img src="https://cdn.sa.net/2023/12/18/q3xmodwJFcIbG2H.png" alt="Xshell选择程序文件夹"  loading="lazy" referrerPolicy="no-referrer">
+</p>
+
+<p>安装状态<br />
+
+
+<img src="https://cdn.sa.net/2023/12/18/tZxmwKNk2icsOMP.png" alt="Xshell安装状态"  loading="lazy" referrerPolicy="no-referrer">
+</p>
+
+<p>安装完成<br />
+
+
+<img src="https://cdn.sa.net/2023/12/18/U5mRjdeFt7iCDAl.png" alt="Xshell安装完成"  loading="lazy" referrerPolicy="no-referrer">
+</p>
+
+<p>输入名称跟邮箱来注册，之后点击提交<br />
+
+
+<img src="https://cdn.sa.net/2023/12/18/opRC8jb6VGqN4Y2.png" alt="Xshell注册"  loading="lazy" referrerPolicy="no-referrer">
+</p>
+
+<p>注册完成，点击确定<br />
+
+
+<img src="https://cdn.sa.net/2023/12/18/pFl4OTYHWwrcBzf.png" alt="Xshell注册完成"  loading="lazy" referrerPolicy="no-referrer">
+</p>
 
 <h2 id="登录vps">登录VPS</h2>
 
-<p>在桌面找到 Xshell ，打开它，新建一个会话。</p>
+<p>在 Xshell 新建一个会话。</p>
 
 
 
