@@ -738,7 +738,7 @@ Just My Socks 购买及使用
 <h2 id="结算">结算</h2>
 
 <p>推荐使用搬瓦工优惠码：
-<a href="https://on.affpass.com/go/bwg" rel="nofollow" target="_blank">BWHNCXNVXV</a>
+<a href="https://on.affpass.com/go/bwg" rel="nofollow" target="_blank">BWHCCNCXVV</a>
 </p>
 
 <p>这个优惠码是搬瓦工目前最高优惠的优惠码<br />
