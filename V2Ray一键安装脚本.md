@@ -866,7 +866,7 @@ Just My Socks 详细图文购买教程
 
 <h2 id="设置dns">设置DNS</h2>
 
-<p>请看：<a href="https://233boy.com/v2ray/v2ray-dns.md">V2Ray 脚本 DNS 设置</a></p>
+<p>请看：<a href="https://233boy.com/v2ray/v2ray-dns/">V2Ray 脚本 DNS 设置</a></p>
 
 <h2 id="中转">中转</h2>
 
