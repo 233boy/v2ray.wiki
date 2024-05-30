@@ -86,13 +86,13 @@ Just My Socks 详细图文购买教程
 </a>
 </p>
 
-<h2 id="xray-脚本">Xray 脚本</h2>
+<h2 id="sing-box脚本-推荐">sing-box脚本(推荐)</h2>
 
-<p>推荐使用 Xray 脚本，以使用最新的 VLESS-XTLS-uTLS-REALITY 协议</p>
+<p>备注，推荐使用 sing-box 脚本，支持更多协议，如 REALITY，TUIC，Trojan，Hysteria2 等协议</p>
 
-<blockquote>
-<p>请看：<a href="https://github.com/233boy/Xray/wiki/Xray一键安装脚本" target="_blank">Xray 一键安装脚本</a></p>
-</blockquote>
+<p>请看：<a href="https://github.com/233boy/sing-box/wiki/sing-box一键安装脚本" target="_blank">sing-box一键安装脚本</a></p>
+
+<p>你完全可以使用 sing-box 脚本来代替 v2ray 脚本使用。</p>
 
 <h2 id="搭建教程">搭建教程</h2>
 
