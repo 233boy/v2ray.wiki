@@ -745,6 +745,21 @@ Just My Socks 详细图文购买教程
 <p>谨慎使用此选项</p>
 </blockquote>
 
+<h2 id="client">client</h2>
+
+<p>client 参数可生成适用于客户端的 json，仅供参考</p>
+
+<p>用法：<code>v2ray client [name]</code></p>
+
+<p>举例：</p>
+
+<ul>
+<li><code>v2ray client</code><br /></li>
+<li><code>v2ray client tcp</code><br /></li>
+<li><code>v2ray client tls</code><br />
+<br /></li>
+</ul>
+
 <h2 id="gen">gen</h2>
 
 <p>gen 参数跟 add 参数用法一样，但是 gen 参数只返回 JSON 内容，不会创建配置，仅供测试使用</p>
