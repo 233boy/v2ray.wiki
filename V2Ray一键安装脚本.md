@@ -747,7 +747,7 @@ Just My Socks 详细图文购买教程
 
 <h2 id="client">client</h2>
 
-<p>client 参数可生成适用于客户端的 json，仅供参考</p>
+<p>client 参数可生成适用于客户端的 json，仅供参考，默认生成的配置本地 socks5 监听端口为 2333</p>
 
 <p>用法：<code>v2ray client [name]</code></p>
 
