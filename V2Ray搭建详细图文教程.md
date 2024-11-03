@@ -162,6 +162,17 @@ Just My Socks 详细图文购买教程
 <tr>
 <td align="center"><strong>限时推荐，CN2 GIA</strong></td>
 <td align="center">1 核</td>
+<td align="center">1GB</td>
+<td align="center">20 GB</td>
+<td align="center">2.5G</td>
+<td align="center">1000GB / 月</td>
+<td align="center"><strong>$53 / 年</strong></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/149" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center"><strong>限时推荐，CN2 GIA</strong></td>
+<td align="center">1 核</td>
 <td align="center">768MB</td>
 <td align="center">15 GB</td>
 <td align="center">1.5G</td>
@@ -644,6 +655,17 @@ Just My Socks 详细图文购买教程
 <tr>
 <td align="center"><strong>限时推荐，CN2 GIA</strong></td>
 <td align="center">1 核</td>
+<td align="center">1GB</td>
+<td align="center">20 GB</td>
+<td align="center">2.5G</td>
+<td align="center">1000GB / 月</td>
+<td align="center"><strong>$53 / 年</strong></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/149" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center"><strong>限时推荐，CN2 GIA</strong></td>
+<td align="center">1 核</td>
 <td align="center">768MB</td>
 <td align="center">15 GB</td>
 <td align="center">1.5G</td>
@@ -804,7 +826,7 @@ Just My Socks 购买及使用
 <h2 id="结算">结算</h2>
 
 <p>推荐使用搬瓦工优惠码：
-<a href="https://on.affpass.com/go/bwg" rel="nofollow" target="_blank">BWHCCNCXVV</a>
+<a href="https://on.affpass.com/go/bwg" rel="nofollow" target="_blank">BWHCGLUKKB</a>
 </p>
 
 <p>这个优惠码是搬瓦工目前最高优惠的优惠码<br />
