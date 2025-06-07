@@ -1350,7 +1350,7 @@ Just My Socks 购买及使用
 
 <p><a href="https://github.com/233boy/v2ray/wiki/justmysocks详细图文购买教程" target="_blank">Just My Socks</a> 是搬瓦工提供的服务，不怕跑路，非国人商家，无须担心 IP 被墙问题。</p>
 
-<p>购买教程：<a href="https://github.com/233boy/v2ray/wiki/justmysocks详细图文购买教程" target="_blank">Just My Socks 购买及使用</a></p>
+<p>购买教程：<a href="https://github.com/233boy/v2ray/wiki/justmysocks详细图文购买教程" target="_blank">Just My Socks 详细图文购买教程</a></p>
 
 <h2 id="其他">其他</h2>
 
