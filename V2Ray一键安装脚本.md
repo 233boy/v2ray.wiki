@@ -76,12 +76,12 @@
 
 <p>如果你只是单纯的翻，墙需求，可以购买机场的，不用自己搭建什么的，省心省力。</p>
 
-<p>机场推荐： <a href="https://on.affpass.com/go/jms" target="_blank">Just My Socks</a></p>
+<p>机场推荐： <a href="https://github.com/233boy/v2ray/wiki/justmysocks详细图文购买教程" target="_blank">Just My Socks</a></p>
 
-<p><a href="https://on.affpass.com/go/jms" target="_blank">Just My Socks</a> 是搬瓦工提供的 Shadowsocks &amp; V2Ray 服务，不怕跑路，非国人商家，无须担心 IP 被墙问题。</p>
+<p><a href="https://github.com/233boy/v2ray/wiki/justmysocks详细图文购买教程" target="_blank">Just My Socks</a> 是搬瓦工提供的 Shadowsocks &amp; V2Ray 服务，不怕跑路，非国人商家，无须担心 IP 被墙问题。</p>
 
 <p>购买教程：
-<a href="https://bwgjms.com/post/how-to-buy-justmysocks/" target="_blank">
+<a href="https://github.com/233boy/v2ray/wiki/justmysocks%e8%af%a6%e7%bb%86%e5%9b%be%e6%96%87%e8%b4%ad%e4%b9%b0%e6%95%99%e7%a8%8b" target="_blank">
 Just My Socks 详细图文购买教程  
 </a>
 </p>
