@@ -167,7 +167,7 @@ Just My Socks 详细图文购买教程
 <td align="center">2.5G</td>
 <td align="center">1000GB / 月</td>
 <td align="center"><strong>$39 / 年</strong></td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/156" target="_blank">购买</a></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/159" target="_blank">购买</a></td>
 </tr>
 
 <tr>
@@ -698,6 +698,17 @@ Just My Socks 详细图文购买教程
 <tbody>
 <tr>
 <td align="center"><strong>限时推荐，CN2 GIA</strong></td>
+<td align="center">1 核</td>
+<td align="center">1GB</td>
+<td align="center">20 GB</td>
+<td align="center">2.5G</td>
+<td align="center">1000GB / 月</td>
+<td align="center"><strong>$39 / 年</strong></td>
+<td align="center"><a href="https://on.affpass.com/go/bwg/159" target="_blank">购买</a></td>
+</tr>
+
+<tr>
+<td align="center"><strong>限时推荐，CN2 GIA</strong></td>
 <td align="center">2 核</td>
 <td align="center">2GB</td>
 <td align="center">40 GB</td>
@@ -705,17 +716,6 @@ Just My Socks 详细图文购买教程
 <td align="center">2000GB / 月</td>
 <td align="center"><strong>$49 / 年</strong></td>
 <td align="center"><a href="https://on.affpass.com/go/bwg/157" target="_blank">购买</a></td>
-</tr>
-
-<tr>
-<td align="center"><strong>限时推荐，CN2 GIA</strong></td>
-<td align="center">1 核</td>
-<td align="center">1GB</td>
-<td align="center">20 GB</td>
-<td align="center">2.5G</td>
-<td align="center">1000GB / 月</td>
-<td align="center"><strong>$39 / 年</strong></td>
-<td align="center"><a href="https://on.affpass.com/go/bwg/156" target="_blank">购买</a></td>
 </tr>
 
 <tr>
