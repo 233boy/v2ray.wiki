@@ -103,7 +103,7 @@ Just My Socks 详细图文购买教程
 <p>系统支持：Ubuntu，Debian，CentOS，推荐使用 Ubuntu 22，谨慎使用 CentOS，脚本可能无法正常运行！</p>
 
 <p>执行如下命令：</p>
-<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-bash" data-lang="bash">bash &lt;<span style="color:#f92672">(</span>wget -qO- -o- https://git.io/v2ray.sh<span style="color:#f92672">)</span></code></pre></div>
+<div class="highlight"><pre style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4"><code class="language-bash" data-lang="bash">bash &lt;<span style="color:#f92672">(</span>wget -qO- -o- https://github.com/233boy/v2ray/raw/master/install.sh<span style="color:#f92672">)</span></code></pre></div>
 <h2 id="安装完成">安装完成</h2>
 
 <p>当你执行了上面的安装命令，并且没有错误提示的话，那么你就能看到类似下面的图片</p>
