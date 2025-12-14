@@ -1,5 +1,5 @@
 <div class="post-content">
-<p>最好用的 V2Ray 一键安装脚本 &amp; 管理脚本</p>
+<p>翻墙最好用的 V2Ray 一键安装脚本 &amp; 管理脚本</p>
 
 <h2 id="介绍">介绍</h2>
 
